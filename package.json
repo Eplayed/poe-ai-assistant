@@ -1,0 +1,10 @@
+{
+  "name": "poe-ai-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "api:dev": "cd apps/api && uvicorn app.main:app --reload --port 8000",
+    "web:dev": "cd apps/web && npm run dev",
+    "test:api": "cd apps/api && python -m pytest tests -v"
+  }
+}
